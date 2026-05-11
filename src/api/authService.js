@@ -2,7 +2,7 @@ import { mockUsers } from '../mocks/data';
 
 const delay = (ms) => new Promise(res => setTimeout(res, ms));
 
-// TASK 4: authService simulating /api/auth/login
+// TASK 4
 export const authService = {
   login: async (email, password) => {
     await delay(800);

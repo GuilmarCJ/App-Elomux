@@ -1,4 +1,4 @@
-// TASK 10: centralized permissions utility
+// TASK 10: centralizar permisos por rol y función de verificación
 const PERMISSIONS = {
   admin:  { canCreate: true,  canEdit: true,  canDelete: true,  canChangeStatus: true,  canViewDetails: true },
   editor: { canCreate: true,  canEdit: true,  canDelete: false, canChangeStatus: true,  canViewDetails: true },

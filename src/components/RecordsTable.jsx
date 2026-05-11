@@ -1,6 +1,6 @@
 import { useState, useMemo } from 'react';
 import { can } from '../utils/permissions';
-
+// TASK 2: tabla de registros con búsqueda por nombre/documento y filtro por estado
 const Badge = ({ status }) => {
   const styles = {
     activo:    'bg-green-100 text-green-700',

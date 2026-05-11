@@ -1,11 +1,11 @@
-// Mock users for auth
+// Mock de usuarios para autenticación
 export const mockUsers = [
   { id: 1, email: 'admin@empresa.com', password: '123456', name: 'Admin Principal', role: 'admin' },
   { id: 2, email: 'editor@empresa.com', password: '123456', name: 'Editor López', role: 'editor' },
   { id: 3, email: 'viewer@empresa.com', password: '123456', name: 'Visor García', role: 'viewer' },
 ];
 
-// Mock records
+// Mock de registros para la tabla y detalles
 export const mockRecords = [
   {
     id: 1, name: 'María Fernanda Torres', document: '12345678', email: 'maria@correo.com',

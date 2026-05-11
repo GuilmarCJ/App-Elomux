@@ -1,4 +1,4 @@
-// TASK 1: form validation helpers
+// TASK 1:
 export const validators = {
   required: (v) => (!v || !String(v).trim()) ? 'Campo obligatorio' : null,
   email: (v) => !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? 'Formato de correo inválido' : null,

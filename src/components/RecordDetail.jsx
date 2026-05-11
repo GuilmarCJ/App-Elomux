@@ -1,5 +1,5 @@
 import { can } from '../utils/permissions';
-
+// TASK 3: vista detalle de un registro con fechas, contacto y observaciones
 const Badge = ({ status }) => {
   const styles = {
     activo:    'bg-green-100 text-green-700',

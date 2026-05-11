@@ -3,7 +3,7 @@ import { authService } from '../api/authService';
 
 const AuthContext = createContext(null);
 
-// TASK 9: session management with token in memory, simulated refresh, auto-logout
+// TASK 9
 const INACTIVITY_TIMEOUT = 15 * 60 * 1000; // 15 min
 
 export function AuthProvider({ children }) {
